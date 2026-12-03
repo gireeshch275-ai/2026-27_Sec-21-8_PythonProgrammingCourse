@@ -6,3 +6,13 @@ for i in range(1, 11):
     print(i)
 
 print("Loop stopped")
+
+i = 1
+
+while i <= 10:
+    if i == 5:
+        break
+    print(i)
+    i = i + 1
+
+print("Loop stopped")
